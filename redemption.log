@@ -57301,3 +57301,667 @@
   TOTAL SUCCESSFUL / CLAIMED : 508 / 676
 ==========================================
 
+2026-12-02 17:09:52,891 [INFO] ::group::Fetching Gift Codes from Google Sheet (tab: g_codes)
+2026-12-02 17:09:53,611 [INFO] [✓] Successfully loaded 15 codes from 'g_codes'.
+2026-12-02 17:09:53,612 [INFO] ::group::Fetching Accounts from Google Sheet (tab: player_ids)
+2026-12-02 17:09:53,829 [INFO] [✓] Loaded 52 UNIQUE Player IDs (Processed 52 total rows, skipped 0 duplicates).
+2026-12-02 17:09:53,831 [INFO] === Starting Batch Redemption Run ===
+2026-12-02 17:09:53,831 [INFO] Target Accounts  : 52 Unique Player IDs
+2026-12-02 17:09:53,831 [INFO] History Memory   : 69 Unique Player IDs recorded
+
+2026-12-02 17:09:53,831 [INFO] --- Code: '2ndYoutubeKR' ---
+2026-12-02 17:09:53,831 [INFO]   [⏩] SKIPPED         | Player ID: 206258850 (Already in history)
+2026-12-02 17:09:53,831 [INFO]   [⏩] SKIPPED         | Player ID: 178680408 (Already in history)
+2026-12-02 17:09:53,831 [INFO]   [⏩] SKIPPED         | Player ID: 197646356 (Already in history)
+2026-12-02 17:09:53,831 [INFO]   [⏩] SKIPPED         | Player ID: 190841885 (Already in history)
+2026-12-02 17:09:53,831 [INFO]   [⏩] SKIPPED         | Player ID: 198841815 (Already in history)
+2026-12-02 17:09:53,831 [INFO]   [⏩] SKIPPED         | Player ID: 200398539 (Already in history)
+2026-12-02 17:09:53,831 [INFO]   [⏩] SKIPPED         | Player ID: 233533445 (Already in history)
+2026-12-02 17:09:53,831 [INFO]   [⏩] SKIPPED         | Player ID: 179712561 (Already in history)
+2026-12-02 17:09:53,831 [INFO]   [⏩] SKIPPED         | Player ID: 248462897 (Already in history)
+2026-12-02 17:09:53,831 [INFO]   [⏩] SKIPPED         | Player ID: 179286900 (Already in history)
+2026-12-02 17:09:53,831 [INFO]   [⏩] SKIPPED         | Player ID: 138961481 (Already in history)
+2026-12-02 17:09:53,831 [INFO]   [⏩] SKIPPED         | Player ID: 215505556 (Already in history)
+2026-12-02 17:09:53,831 [INFO]   [⏩] SKIPPED         | Player ID: 191206910 (Already in history)
+2026-12-02 17:09:53,831 [INFO]   [⏩] SKIPPED         | Player ID: 206396393 (Already in history)
+2026-12-02 17:09:53,831 [INFO]   [⏩] SKIPPED         | Player ID: 199841828 (Already in history)
+2026-12-02 17:09:53,831 [INFO]   [⏩] SKIPPED         | Player ID: 181956502 (Already in history)
+2026-12-02 17:09:53,831 [INFO]   [⏩] SKIPPED         | Player ID: 215135464 (Already in history)
+2026-12-02 17:09:53,831 [INFO]   [⏩] SKIPPED         | Player ID: 221630710 (Already in history)
+2026-12-02 17:09:53,831 [INFO]   [⏩] SKIPPED         | Player ID: 198153961 (Already in history)
+2026-12-02 17:09:53,831 [INFO]   [⏩] SKIPPED         | Player ID: 206052445 (Already in history)
+2026-12-02 17:09:53,831 [INFO]   [⏩] SKIPPED         | Player ID: 288526153 (Already in history)
+2026-12-02 17:09:53,831 [INFO]   [⏩] SKIPPED         | Player ID: 236945509 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 194344232 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 178860721 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 252053499 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 178259965 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 232920331 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 221862687 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 199530391 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 207493182 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 181758388 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 197220451 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 270999856 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 179303271 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 230281501 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 236856728 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 243858391 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 233666803 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 147982644 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 178615267 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 711972452 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 711987337 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 708955382 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 164962541 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 359646774 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 191998452 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 651011180 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 221316395 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 199940192 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 746675875 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 253810329 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 189717993 (Already in history)
+2026-12-02 17:09:53,832 [INFO] --- Code: '1stYoutubeKR' ---
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 206258850 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 178680408 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 197646356 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 190841885 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 198841815 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 200398539 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 233533445 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 179712561 (Already in history)
+2026-12-02 17:09:53,832 [INFO]   [⏩] SKIPPED         | Player ID: 248462897 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 179286900 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 138961481 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 215505556 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 191206910 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 206396393 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 199841828 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 181956502 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 215135464 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 221630710 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 198153961 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 206052445 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 288526153 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 236945509 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 194344232 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 178860721 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 252053499 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 178259965 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 232920331 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 221862687 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 199530391 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 207493182 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 181758388 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 197220451 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 270999856 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 179303271 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 230281501 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 236856728 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 243858391 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 233666803 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 147982644 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 178615267 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 711972452 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 711987337 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 708955382 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 164962541 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 359646774 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 191998452 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 651011180 (Already in history)
+2026-12-02 17:09:53,833 [INFO]   [⏩] SKIPPED         | Player ID: 221316395 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 199940192 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 746675875 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 253810329 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 189717993 (Already in history)
+2026-12-02 17:09:53,834 [INFO] --- Code: 'gogoWOS' ---
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 206258850 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 178680408 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 197646356 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 190841885 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 198841815 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 200398539 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 233533445 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 179712561 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 248462897 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 179286900 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 138961481 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 215505556 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 191206910 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 206396393 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 199841828 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 181956502 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 215135464 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 221630710 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 198153961 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 206052445 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 288526153 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 236945509 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 194344232 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 178860721 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 252053499 (Already in history)
+2026-12-02 17:09:53,834 [INFO]   [⏩] SKIPPED         | Player ID: 178259965 (Already in history)
+2026-12-02 17:09:53,835 [INFO]   [⏩] SKIPPED         | Player ID: 232920331 (Already in history)
+2026-12-02 17:09:53,835 [INFO]   [⏩] SKIPPED         | Player ID: 221862687 (Already in history)
+2026-12-02 17:09:53,835 [INFO]   [⏩] SKIPPED         | Player ID: 199530391 (Already in history)
+2026-12-02 17:09:53,835 [INFO]   [⏩] SKIPPED         | Player ID: 207493182 (Already in history)
+2026-12-02 17:09:53,835 [INFO]   [⏩] SKIPPED         | Player ID: 181758388 (Already in history)
+2026-12-02 17:09:53,835 [INFO]   [⏩] SKIPPED         | Player ID: 197220451 (Already in history)
+2026-12-02 17:09:53,835 [INFO]   [⏩] SKIPPED         | Player ID: 270999856 (Already in history)
+2026-12-02 17:09:53,835 [INFO]   [⏩] SKIPPED         | Player ID: 179303271 (Already in history)
+2026-12-02 17:09:53,835 [INFO]   [⏩] SKIPPED         | Player ID: 230281501 (Already in history)
+2026-12-02 17:09:53,835 [INFO]   [⏩] SKIPPED         | Player ID: 236856728 (Already in history)
+2026-12-02 17:09:53,835 [INFO]   [⏩] SKIPPED         | Player ID: 243858391 (Already in history)
+2026-12-02 17:09:53,835 [INFO]   [⏩] SKIPPED         | Player ID: 233666803 (Already in history)
+2026-12-02 17:09:53,835 [INFO]   [⏩] SKIPPED         | Player ID: 147982644 (Already in history)
+2026-12-02 17:09:53,835 [INFO]   [⏩] SKIPPED         | Player ID: 178615267 (Already in history)
+2026-12-02 17:09:53,835 [INFO]   [⏩] SKIPPED         | Player ID: 711972452 (Already in history)
+2026-12-02 17:09:53,835 [INFO]   [⏩] SKIPPED         | Player ID: 711987337 (Already in history)
+2026-12-02 17:09:53,835 [INFO]   [⏩] SKIPPED         | Player ID: 708955382 (Already in history)
+2026-12-02 17:09:53,835 [INFO]   [⏩] SKIPPED         | Player ID: 164962541 (Already in history)
+2026-12-02 17:09:53,835 [INFO]   [⏩] SKIPPED         | Player ID: 359646774 (Already in history)
+2026-12-02 17:09:53,835 [INFO]   [⏩] SKIPPED         | Player ID: 191998452 (Already in history)
+2026-12-02 17:09:53,836 [INFO]   [⏩] SKIPPED         | Player ID: 651011180 (Already in history)
+2026-12-02 17:09:53,836 [INFO]   [⏩] SKIPPED         | Player ID: 221316395 (Already in history)
+2026-12-02 17:09:53,836 [INFO]   [⏩] SKIPPED         | Player ID: 199940192 (Already in history)
+2026-12-02 17:09:53,836 [INFO]   [⏩] SKIPPED         | Player ID: 746675875 (Already in history)
+2026-12-02 17:09:53,836 [INFO]   [⏩] SKIPPED         | Player ID: 253810329 (Already in history)
+2026-12-02 17:09:53,836 [INFO]   [⏩] SKIPPED         | Player ID: 189717993 (Already in history)
+2026-12-02 17:09:53,836 [INFO] --- Code: '100gomYTKOR' [SKIPPED: Marked as Expired in Memory] ---
+2026-12-02 17:09:53,836 [INFO] --- Code: 'GuDokYTKOR' ---
+2026-12-02 17:09:53,836 [INFO]   [⏩] SKIPPED         | Player ID: 206258850 (Already in history)
+2026-12-02 17:09:53,836 [INFO]   [⏩] SKIPPED         | Player ID: 178680408 (Already in history)
+2026-12-02 17:09:53,836 [INFO]   [⏩] SKIPPED         | Player ID: 197646356 (Already in history)
+2026-12-02 17:09:53,836 [INFO]   [⏩] SKIPPED         | Player ID: 190841885 (Already in history)
+2026-12-02 17:09:53,836 [INFO]   [⏩] SKIPPED         | Player ID: 198841815 (Already in history)
+2026-12-02 17:09:53,836 [INFO]   [⏩] SKIPPED         | Player ID: 200398539 (Already in history)
+2026-12-02 17:09:53,836 [INFO]   [⏩] SKIPPED         | Player ID: 233533445 (Already in history)
+2026-12-02 17:09:53,836 [INFO]   [⏩] SKIPPED         | Player ID: 179712561 (Already in history)
+2026-12-02 17:09:53,836 [INFO]   [⏩] SKIPPED         | Player ID: 248462897 (Already in history)
+2026-12-02 17:09:53,836 [INFO]   [⏩] SKIPPED         | Player ID: 179286900 (Already in history)
+2026-12-02 17:09:53,836 [INFO]   [⏩] SKIPPED         | Player ID: 138961481 (Already in history)
+2026-12-02 17:09:53,836 [INFO]   [⏩] SKIPPED         | Player ID: 215505556 (Already in history)
+2026-12-02 17:09:53,836 [INFO]   [⏩] SKIPPED         | Player ID: 191206910 (Already in history)
+2026-12-02 17:09:53,837 [INFO]   [⏩] SKIPPED         | Player ID: 206396393 (Already in history)
+2026-12-02 17:09:53,837 [INFO]   [⏩] SKIPPED         | Player ID: 199841828 (Already in history)
+2026-12-02 17:09:53,837 [INFO]   [⏩] SKIPPED         | Player ID: 181956502 (Already in history)
+2026-12-02 17:09:53,837 [INFO]   [⏩] SKIPPED         | Player ID: 215135464 (Already in history)
+2026-12-02 17:09:53,837 [INFO]   [⏩] SKIPPED         | Player ID: 221630710 (Already in history)
+2026-12-02 17:09:53,837 [INFO]   [⏩] SKIPPED         | Player ID: 198153961 (Already in history)
+2026-12-02 17:09:53,837 [INFO]   [⏩] SKIPPED         | Player ID: 206052445 (Already in history)
+2026-12-02 17:09:53,837 [INFO]   [⏩] SKIPPED         | Player ID: 288526153 (Already in history)
+2026-12-02 17:09:53,837 [INFO]   [⏩] SKIPPED         | Player ID: 236945509 (Already in history)
+2026-12-02 17:09:53,837 [INFO]   [⏩] SKIPPED         | Player ID: 194344232 (Already in history)
+2026-12-02 17:09:53,837 [INFO]   [⏩] SKIPPED         | Player ID: 178860721 (Already in history)
+2026-12-02 17:09:53,837 [INFO]   [⏩] SKIPPED         | Player ID: 252053499 (Already in history)
+2026-12-02 17:09:53,837 [INFO]   [⏩] SKIPPED         | Player ID: 178259965 (Already in history)
+2026-12-02 17:09:53,837 [INFO]   [⏩] SKIPPED         | Player ID: 232920331 (Already in history)
+2026-12-02 17:09:53,837 [INFO]   [⏩] SKIPPED         | Player ID: 221862687 (Already in history)
+2026-12-02 17:09:53,837 [INFO]   [⏩] SKIPPED         | Player ID: 199530391 (Already in history)
+2026-12-02 17:09:53,837 [INFO]   [⏩] SKIPPED         | Player ID: 207493182 (Already in history)
+2026-12-02 17:09:53,837 [INFO]   [⏩] SKIPPED         | Player ID: 181758388 (Already in history)
+2026-12-02 17:09:53,837 [INFO]   [⏩] SKIPPED         | Player ID: 197220451 (Already in history)
+2026-12-02 17:09:53,837 [INFO]   [⏩] SKIPPED         | Player ID: 270999856 (Already in history)
+2026-12-02 17:09:53,838 [INFO]   [⏩] SKIPPED         | Player ID: 179303271 (Already in history)
+2026-12-02 17:09:53,838 [INFO]   [⏩] SKIPPED         | Player ID: 230281501 (Already in history)
+2026-12-02 17:09:53,838 [INFO]   [⏩] SKIPPED         | Player ID: 236856728 (Already in history)
+2026-12-02 17:09:53,838 [INFO]   [⏩] SKIPPED         | Player ID: 243858391 (Already in history)
+2026-12-02 17:09:53,838 [INFO]   [⏩] SKIPPED         | Player ID: 233666803 (Already in history)
+2026-12-02 17:09:53,838 [INFO]   [⏩] SKIPPED         | Player ID: 147982644 (Already in history)
+2026-12-02 17:09:53,838 [INFO]   [⏩] SKIPPED         | Player ID: 178615267 (Already in history)
+2026-12-02 17:09:53,838 [INFO]   [⏩] SKIPPED         | Player ID: 711972452 (Already in history)
+2026-12-02 17:09:53,838 [INFO]   [⏩] SKIPPED         | Player ID: 711987337 (Already in history)
+2026-12-02 17:09:53,838 [INFO]   [⏩] SKIPPED         | Player ID: 708955382 (Already in history)
+2026-12-02 17:09:53,838 [INFO]   [⏩] SKIPPED         | Player ID: 164962541 (Already in history)
+2026-12-02 17:09:53,838 [INFO]   [⏩] SKIPPED         | Player ID: 359646774 (Already in history)
+2026-12-02 17:09:53,838 [INFO]   [⏩] SKIPPED         | Player ID: 191998452 (Already in history)
+2026-12-02 17:09:53,838 [INFO]   [⏩] SKIPPED         | Player ID: 651011180 (Already in history)
+2026-12-02 17:09:53,838 [INFO]   [⏩] SKIPPED         | Player ID: 221316395 (Already in history)
+2026-12-02 17:09:53,838 [INFO]   [⏩] SKIPPED         | Player ID: 199940192 (Already in history)
+2026-12-02 17:09:53,838 [INFO]   [⏩] SKIPPED         | Player ID: 746675875 (Already in history)
+2026-12-02 17:09:53,838 [INFO]   [⏩] SKIPPED         | Player ID: 253810329 (Already in history)
+2026-12-02 17:09:53,838 [INFO]   [⏩] SKIPPED         | Player ID: 189717993 (Already in history)
+2026-12-02 17:09:53,838 [INFO] --- Code: 'summer26jp' [SKIPPED: Marked as Expired in Memory] ---
+2026-12-02 17:09:53,838 [INFO] --- Code: 'WOS0812' [SKIPPED: Marked as Expired in Memory] ---
+2026-12-02 17:09:53,839 [INFO] --- Code: 'VAX5g254j' ---
+2026-12-02 17:09:53,839 [INFO]   [⏩] SKIPPED         | Player ID: 206258850 (Already in history)
+2026-12-02 17:09:53,839 [INFO]   [⏩] SKIPPED         | Player ID: 178680408 (Already in history)
+2026-12-02 17:09:53,839 [INFO]   [⏩] SKIPPED         | Player ID: 197646356 (Already in history)
+2026-12-02 17:09:53,839 [INFO]   [⏩] SKIPPED         | Player ID: 190841885 (Already in history)
+2026-12-02 17:09:53,839 [INFO]   [⏩] SKIPPED         | Player ID: 198841815 (Already in history)
+2026-12-02 17:09:53,839 [INFO]   [⏩] SKIPPED         | Player ID: 200398539 (Already in history)
+2026-12-02 17:09:53,839 [INFO]   [⏩] SKIPPED         | Player ID: 233533445 (Already in history)
+2026-12-02 17:09:53,839 [INFO]   [⏩] SKIPPED         | Player ID: 179712561 (Already in history)
+2026-12-02 17:09:53,839 [INFO]   [⏩] SKIPPED         | Player ID: 248462897 (Already in history)
+2026-12-02 17:09:53,839 [INFO]   [⏩] SKIPPED         | Player ID: 179286900 (Already in history)
+2026-12-02 17:09:53,839 [INFO]   [⏩] SKIPPED         | Player ID: 138961481 (Already in history)
+2026-12-02 17:09:53,839 [INFO]   [⏩] SKIPPED         | Player ID: 215505556 (Already in history)
+2026-12-02 17:09:53,839 [INFO]   [⏩] SKIPPED         | Player ID: 191206910 (Already in history)
+2026-12-02 17:09:53,839 [INFO]   [⏩] SKIPPED         | Player ID: 206396393 (Already in history)
+2026-12-02 17:09:53,839 [INFO]   [⏩] SKIPPED         | Player ID: 199841828 (Already in history)
+2026-12-02 17:09:53,839 [INFO]   [⏩] SKIPPED         | Player ID: 181956502 (Already in history)
+2026-12-02 17:09:53,839 [INFO]   [⏩] SKIPPED         | Player ID: 215135464 (Already in history)
+2026-12-02 17:09:53,839 [INFO]   [⏩] SKIPPED         | Player ID: 221630710 (Already in history)
+2026-12-02 17:09:53,839 [INFO]   [⏩] SKIPPED         | Player ID: 198153961 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 206052445 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 288526153 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 236945509 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 194344232 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 178860721 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 252053499 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 178259965 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 232920331 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 221862687 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 199530391 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 207493182 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 181758388 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 197220451 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 270999856 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 179303271 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 230281501 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 236856728 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 243858391 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 233666803 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 147982644 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 178615267 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 711972452 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 711987337 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 708955382 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 164962541 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 359646774 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 191998452 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 651011180 (Already in history)
+2026-12-02 17:09:53,840 [INFO]   [⏩] SKIPPED         | Player ID: 221316395 (Already in history)
+2026-12-02 17:09:54,085 [ERROR]   [✗] FAILED         | Player ID: 199940192 -> USER INFO ERROR.
+2026-12-02 17:09:59,127 [INFO]   [⏩] SKIPPED         | Player ID: 746675875 (Already in history)
+2026-12-02 17:09:59,127 [INFO]   [⏩] SKIPPED         | Player ID: 253810329 (Already in history)
+2026-12-02 17:09:59,295 [ERROR]   [✗] FAILED         | Player ID: 189717993 -> USER INFO ERROR.
+2026-12-02 17:10:05,041 [INFO] --- Code: 'A7K9M2' ---
+2026-12-02 17:10:05,041 [INFO]   [⏩] SKIPPED         | Player ID: 206258850 (Already in history)
+2026-12-02 17:10:05,041 [INFO]   [⏩] SKIPPED         | Player ID: 178680408 (Already in history)
+2026-12-02 17:10:05,041 [INFO]   [⏩] SKIPPED         | Player ID: 197646356 (Already in history)
+2026-12-02 17:10:05,041 [INFO]   [⏩] SKIPPED         | Player ID: 190841885 (Already in history)
+2026-12-02 17:10:05,041 [INFO]   [⏩] SKIPPED         | Player ID: 198841815 (Already in history)
+2026-12-02 17:10:05,041 [INFO]   [⏩] SKIPPED         | Player ID: 200398539 (Already in history)
+2026-12-02 17:10:05,041 [INFO]   [⏩] SKIPPED         | Player ID: 233533445 (Already in history)
+2026-12-02 17:10:05,041 [INFO]   [⏩] SKIPPED         | Player ID: 179712561 (Already in history)
+2026-12-02 17:10:05,041 [INFO]   [⏩] SKIPPED         | Player ID: 248462897 (Already in history)
+2026-12-02 17:10:05,041 [INFO]   [⏩] SKIPPED         | Player ID: 179286900 (Already in history)
+2026-12-02 17:10:05,041 [INFO]   [⏩] SKIPPED         | Player ID: 138961481 (Already in history)
+2026-12-02 17:10:05,041 [INFO]   [⏩] SKIPPED         | Player ID: 215505556 (Already in history)
+2026-12-02 17:10:05,041 [INFO]   [⏩] SKIPPED         | Player ID: 191206910 (Already in history)
+2026-12-02 17:10:05,041 [INFO]   [⏩] SKIPPED         | Player ID: 206396393 (Already in history)
+2026-12-02 17:10:05,041 [INFO]   [⏩] SKIPPED         | Player ID: 199841828 (Already in history)
+2026-12-02 17:10:05,041 [INFO]   [⏩] SKIPPED         | Player ID: 181956502 (Already in history)
+2026-12-02 17:10:05,041 [INFO]   [⏩] SKIPPED         | Player ID: 215135464 (Already in history)
+2026-12-02 17:10:05,042 [INFO]   [⏩] SKIPPED         | Player ID: 221630710 (Already in history)
+2026-12-02 17:10:05,042 [INFO]   [⏩] SKIPPED         | Player ID: 198153961 (Already in history)
+2026-12-02 17:10:05,042 [INFO]   [⏩] SKIPPED         | Player ID: 206052445 (Already in history)
+2026-12-02 17:10:05,042 [INFO]   [⏩] SKIPPED         | Player ID: 288526153 (Already in history)
+2026-12-02 17:10:05,042 [INFO]   [⏩] SKIPPED         | Player ID: 236945509 (Already in history)
+2026-12-02 17:10:05,042 [INFO]   [⏩] SKIPPED         | Player ID: 194344232 (Already in history)
+2026-12-02 17:10:05,042 [INFO]   [⏩] SKIPPED         | Player ID: 178860721 (Already in history)
+2026-12-02 17:10:05,042 [INFO]   [⏩] SKIPPED         | Player ID: 252053499 (Already in history)
+2026-12-02 17:10:05,042 [INFO]   [⏩] SKIPPED         | Player ID: 178259965 (Already in history)
+2026-12-02 17:10:05,042 [INFO]   [⏩] SKIPPED         | Player ID: 232920331 (Already in history)
+2026-12-02 17:10:05,042 [INFO]   [⏩] SKIPPED         | Player ID: 221862687 (Already in history)
+2026-12-02 17:10:05,042 [INFO]   [⏩] SKIPPED         | Player ID: 199530391 (Already in history)
+2026-12-02 17:10:05,042 [INFO]   [⏩] SKIPPED         | Player ID: 207493182 (Already in history)
+2026-12-02 17:10:05,042 [INFO]   [⏩] SKIPPED         | Player ID: 181758388 (Already in history)
+2026-12-02 17:10:05,042 [INFO]   [⏩] SKIPPED         | Player ID: 197220451 (Already in history)
+2026-12-02 17:10:05,042 [INFO]   [⏩] SKIPPED         | Player ID: 270999856 (Already in history)
+2026-12-02 17:10:05,042 [INFO]   [⏩] SKIPPED         | Player ID: 179303271 (Already in history)
+2026-12-02 17:10:05,042 [INFO]   [⏩] SKIPPED         | Player ID: 230281501 (Already in history)
+2026-12-02 17:10:05,042 [INFO]   [⏩] SKIPPED         | Player ID: 236856728 (Already in history)
+2026-12-02 17:10:05,042 [INFO]   [⏩] SKIPPED         | Player ID: 243858391 (Already in history)
+2026-12-02 17:10:05,042 [INFO]   [⏩] SKIPPED         | Player ID: 233666803 (Already in history)
+2026-12-02 17:10:05,042 [INFO]   [⏩] SKIPPED         | Player ID: 147982644 (Already in history)
+2026-12-02 17:10:05,043 [INFO]   [⏩] SKIPPED         | Player ID: 178615267 (Already in history)
+2026-12-02 17:10:05,043 [INFO]   [⏩] SKIPPED         | Player ID: 711972452 (Already in history)
+2026-12-02 17:10:05,043 [INFO]   [⏩] SKIPPED         | Player ID: 711987337 (Already in history)
+2026-12-02 17:10:05,043 [INFO]   [⏩] SKIPPED         | Player ID: 708955382 (Already in history)
+2026-12-02 17:10:05,043 [INFO]   [⏩] SKIPPED         | Player ID: 164962541 (Already in history)
+2026-12-02 17:10:05,043 [INFO]   [⏩] SKIPPED         | Player ID: 359646774 (Already in history)
+2026-12-02 17:10:05,043 [INFO]   [⏩] SKIPPED         | Player ID: 191998452 (Already in history)
+2026-12-02 17:10:05,043 [INFO]   [⏩] SKIPPED         | Player ID: 651011180 (Already in history)
+2026-12-02 17:10:05,043 [INFO]   [⏩] SKIPPED         | Player ID: 221316395 (Already in history)
+2026-12-02 17:10:05,211 [ERROR]   [✗] FAILED         | Player ID: 199940192 -> USER INFO ERROR.
+2026-12-02 17:10:10,033 [INFO]   [⏩] SKIPPED         | Player ID: 746675875 (Already in history)
+2026-12-02 17:10:10,033 [INFO]   [⏩] SKIPPED         | Player ID: 253810329 (Already in history)
+2026-12-02 17:10:10,204 [ERROR]   [✗] FAILED         | Player ID: 189717993 -> USER INFO ERROR.
+2026-12-02 17:10:13,357 [INFO] --- Code: 'WORKERSTHANKS' ---
+2026-12-02 17:10:13,357 [INFO]   [⏩] SKIPPED         | Player ID: 206258850 (Already in history)
+2026-12-02 17:10:13,357 [INFO]   [⏩] SKIPPED         | Player ID: 178680408 (Already in history)
+2026-12-02 17:10:13,357 [INFO]   [⏩] SKIPPED         | Player ID: 197646356 (Already in history)
+2026-12-02 17:10:13,357 [INFO]   [⏩] SKIPPED         | Player ID: 190841885 (Already in history)
+2026-12-02 17:10:13,357 [INFO]   [⏩] SKIPPED         | Player ID: 198841815 (Already in history)
+2026-12-02 17:10:13,357 [INFO]   [⏩] SKIPPED         | Player ID: 200398539 (Already in history)
+2026-12-02 17:10:13,357 [INFO]   [⏩] SKIPPED         | Player ID: 233533445 (Already in history)
+2026-12-02 17:10:13,357 [INFO]   [⏩] SKIPPED         | Player ID: 179712561 (Already in history)
+2026-12-02 17:10:13,357 [INFO]   [⏩] SKIPPED         | Player ID: 248462897 (Already in history)
+2026-12-02 17:10:13,358 [INFO]   [⏩] SKIPPED         | Player ID: 179286900 (Already in history)
+2026-12-02 17:10:13,358 [INFO]   [⏩] SKIPPED         | Player ID: 138961481 (Already in history)
+2026-12-02 17:10:13,358 [INFO]   [⏩] SKIPPED         | Player ID: 215505556 (Already in history)
+2026-12-02 17:10:13,358 [INFO]   [⏩] SKIPPED         | Player ID: 191206910 (Already in history)
+2026-12-02 17:10:13,358 [INFO]   [⏩] SKIPPED         | Player ID: 206396393 (Already in history)
+2026-12-02 17:10:13,358 [INFO]   [⏩] SKIPPED         | Player ID: 199841828 (Already in history)
+2026-12-02 17:10:13,358 [INFO]   [⏩] SKIPPED         | Player ID: 181956502 (Already in history)
+2026-12-02 17:10:13,358 [INFO]   [⏩] SKIPPED         | Player ID: 215135464 (Already in history)
+2026-12-02 17:10:13,358 [INFO]   [⏩] SKIPPED         | Player ID: 221630710 (Already in history)
+2026-12-02 17:10:13,358 [INFO]   [⏩] SKIPPED         | Player ID: 198153961 (Already in history)
+2026-12-02 17:10:13,358 [INFO]   [⏩] SKIPPED         | Player ID: 206052445 (Already in history)
+2026-12-02 17:10:13,358 [INFO]   [⏩] SKIPPED         | Player ID: 288526153 (Already in history)
+2026-12-02 17:10:13,358 [INFO]   [⏩] SKIPPED         | Player ID: 236945509 (Already in history)
+2026-12-02 17:10:13,358 [INFO]   [⏩] SKIPPED         | Player ID: 194344232 (Already in history)
+2026-12-02 17:10:13,358 [INFO]   [⏩] SKIPPED         | Player ID: 178860721 (Already in history)
+2026-12-02 17:10:13,358 [INFO]   [⏩] SKIPPED         | Player ID: 252053499 (Already in history)
+2026-12-02 17:10:13,358 [INFO]   [⏩] SKIPPED         | Player ID: 178259965 (Already in history)
+2026-12-02 17:10:13,358 [INFO]   [⏩] SKIPPED         | Player ID: 232920331 (Already in history)
+2026-12-02 17:10:13,358 [INFO]   [⏩] SKIPPED         | Player ID: 221862687 (Already in history)
+2026-12-02 17:10:13,358 [INFO]   [⏩] SKIPPED         | Player ID: 199530391 (Already in history)
+2026-12-02 17:10:13,358 [INFO]   [⏩] SKIPPED         | Player ID: 207493182 (Already in history)
+2026-12-02 17:10:13,359 [INFO]   [⏩] SKIPPED         | Player ID: 181758388 (Already in history)
+2026-12-02 17:10:13,359 [INFO]   [⏩] SKIPPED         | Player ID: 197220451 (Already in history)
+2026-12-02 17:10:13,359 [INFO]   [⏩] SKIPPED         | Player ID: 270999856 (Already in history)
+2026-12-02 17:10:13,359 [INFO]   [⏩] SKIPPED         | Player ID: 179303271 (Already in history)
+2026-12-02 17:10:13,359 [INFO]   [⏩] SKIPPED         | Player ID: 230281501 (Already in history)
+2026-12-02 17:10:13,359 [INFO]   [⏩] SKIPPED         | Player ID: 236856728 (Already in history)
+2026-12-02 17:10:13,359 [INFO]   [⏩] SKIPPED         | Player ID: 243858391 (Already in history)
+2026-12-02 17:10:13,359 [INFO]   [⏩] SKIPPED         | Player ID: 233666803 (Already in history)
+2026-12-02 17:10:13,359 [INFO]   [⏩] SKIPPED         | Player ID: 147982644 (Already in history)
+2026-12-02 17:10:13,359 [INFO]   [⏩] SKIPPED         | Player ID: 178615267 (Already in history)
+2026-12-02 17:10:13,359 [INFO]   [⏩] SKIPPED         | Player ID: 711972452 (Already in history)
+2026-12-02 17:10:13,359 [INFO]   [⏩] SKIPPED         | Player ID: 711987337 (Already in history)
+2026-12-02 17:10:13,359 [INFO]   [⏩] SKIPPED         | Player ID: 708955382 (Already in history)
+2026-12-02 17:10:13,359 [INFO]   [⏩] SKIPPED         | Player ID: 164962541 (Already in history)
+2026-12-02 17:10:13,359 [INFO]   [⏩] SKIPPED         | Player ID: 359646774 (Already in history)
+2026-12-02 17:10:13,359 [INFO]   [⏩] SKIPPED         | Player ID: 191998452 (Already in history)
+2026-12-02 17:10:13,359 [INFO]   [⏩] SKIPPED         | Player ID: 651011180 (Already in history)
+2026-12-02 17:10:13,359 [INFO]   [⏩] SKIPPED         | Player ID: 221316395 (Already in history)
+2026-12-02 17:10:13,499 [ERROR]   [✗] FAILED         | Player ID: 199940192 -> USER INFO ERROR.
+2026-12-02 17:10:17,593 [INFO]   [⏩] SKIPPED         | Player ID: 746675875 (Already in history)
+2026-12-02 17:10:17,593 [INFO]   [⏩] SKIPPED         | Player ID: 253810329 (Already in history)
+2026-12-02 17:10:17,769 [ERROR]   [✗] FAILED         | Player ID: 189717993 -> USER INFO ERROR.
+2026-12-02 17:10:21,763 [INFO] --- Code: 'WOS27TGS' ---
+2026-12-02 17:10:21,763 [INFO]   [⏩] SKIPPED         | Player ID: 206258850 (Already in history)
+2026-12-02 17:10:21,763 [INFO]   [⏩] SKIPPED         | Player ID: 178680408 (Already in history)
+2026-12-02 17:10:21,763 [INFO]   [⏩] SKIPPED         | Player ID: 197646356 (Already in history)
+2026-12-02 17:10:21,763 [INFO]   [⏩] SKIPPED         | Player ID: 190841885 (Already in history)
+2026-12-02 17:10:21,763 [INFO]   [⏩] SKIPPED         | Player ID: 198841815 (Already in history)
+2026-12-02 17:10:21,763 [INFO]   [⏩] SKIPPED         | Player ID: 200398539 (Already in history)
+2026-12-02 17:10:21,763 [INFO]   [⏩] SKIPPED         | Player ID: 233533445 (Already in history)
+2026-12-02 17:10:21,763 [INFO]   [⏩] SKIPPED         | Player ID: 179712561 (Already in history)
+2026-12-02 17:10:21,763 [INFO]   [⏩] SKIPPED         | Player ID: 248462897 (Already in history)
+2026-12-02 17:10:21,763 [INFO]   [⏩] SKIPPED         | Player ID: 179286900 (Already in history)
+2026-12-02 17:10:21,763 [INFO]   [⏩] SKIPPED         | Player ID: 138961481 (Already in history)
+2026-12-02 17:10:21,764 [INFO]   [⏩] SKIPPED         | Player ID: 215505556 (Already in history)
+2026-12-02 17:10:21,764 [INFO]   [⏩] SKIPPED         | Player ID: 191206910 (Already in history)
+2026-12-02 17:10:21,764 [INFO]   [⏩] SKIPPED         | Player ID: 206396393 (Already in history)
+2026-12-02 17:10:21,764 [INFO]   [⏩] SKIPPED         | Player ID: 199841828 (Already in history)
+2026-12-02 17:10:21,764 [INFO]   [⏩] SKIPPED         | Player ID: 181956502 (Already in history)
+2026-12-02 17:10:21,764 [INFO]   [⏩] SKIPPED         | Player ID: 215135464 (Already in history)
+2026-12-02 17:10:21,764 [INFO]   [⏩] SKIPPED         | Player ID: 221630710 (Already in history)
+2026-12-02 17:10:21,764 [INFO]   [⏩] SKIPPED         | Player ID: 198153961 (Already in history)
+2026-12-02 17:10:21,764 [INFO]   [⏩] SKIPPED         | Player ID: 206052445 (Already in history)
+2026-12-02 17:10:21,764 [INFO]   [⏩] SKIPPED         | Player ID: 288526153 (Already in history)
+2026-12-02 17:10:21,764 [INFO]   [⏩] SKIPPED         | Player ID: 236945509 (Already in history)
+2026-12-02 17:10:21,764 [INFO]   [⏩] SKIPPED         | Player ID: 194344232 (Already in history)
+2026-12-02 17:10:21,764 [INFO]   [⏩] SKIPPED         | Player ID: 178860721 (Already in history)
+2026-12-02 17:10:21,764 [INFO]   [⏩] SKIPPED         | Player ID: 252053499 (Already in history)
+2026-12-02 17:10:21,764 [INFO]   [⏩] SKIPPED         | Player ID: 178259965 (Already in history)
+2026-12-02 17:10:21,764 [INFO]   [⏩] SKIPPED         | Player ID: 232920331 (Already in history)
+2026-12-02 17:10:21,764 [INFO]   [⏩] SKIPPED         | Player ID: 221862687 (Already in history)
+2026-12-02 17:10:21,764 [INFO]   [⏩] SKIPPED         | Player ID: 199530391 (Already in history)
+2026-12-02 17:10:21,764 [INFO]   [⏩] SKIPPED         | Player ID: 207493182 (Already in history)
+2026-12-02 17:10:21,764 [INFO]   [⏩] SKIPPED         | Player ID: 181758388 (Already in history)
+2026-12-02 17:10:21,764 [INFO]   [⏩] SKIPPED         | Player ID: 197220451 (Already in history)
+2026-12-02 17:10:21,765 [INFO]   [⏩] SKIPPED         | Player ID: 270999856 (Already in history)
+2026-12-02 17:10:21,765 [INFO]   [⏩] SKIPPED         | Player ID: 179303271 (Already in history)
+2026-12-02 17:10:21,765 [INFO]   [⏩] SKIPPED         | Player ID: 230281501 (Already in history)
+2026-12-02 17:10:21,765 [INFO]   [⏩] SKIPPED         | Player ID: 236856728 (Already in history)
+2026-12-02 17:10:21,765 [INFO]   [⏩] SKIPPED         | Player ID: 243858391 (Already in history)
+2026-12-02 17:10:21,765 [INFO]   [⏩] SKIPPED         | Player ID: 233666803 (Already in history)
+2026-12-02 17:10:21,765 [INFO]   [⏩] SKIPPED         | Player ID: 147982644 (Already in history)
+2026-12-02 17:10:21,765 [INFO]   [⏩] SKIPPED         | Player ID: 178615267 (Already in history)
+2026-12-02 17:10:21,765 [INFO]   [⏩] SKIPPED         | Player ID: 711972452 (Already in history)
+2026-12-02 17:10:21,765 [INFO]   [⏩] SKIPPED         | Player ID: 711987337 (Already in history)
+2026-12-02 17:10:21,765 [INFO]   [⏩] SKIPPED         | Player ID: 708955382 (Already in history)
+2026-12-02 17:10:21,765 [INFO]   [⏩] SKIPPED         | Player ID: 164962541 (Already in history)
+2026-12-02 17:10:21,765 [INFO]   [⏩] SKIPPED         | Player ID: 359646774 (Already in history)
+2026-12-02 17:10:21,765 [INFO]   [⏩] SKIPPED         | Player ID: 191998452 (Already in history)
+2026-12-02 17:10:21,765 [INFO]   [⏩] SKIPPED         | Player ID: 651011180 (Already in history)
+2026-12-02 17:10:21,765 [INFO]   [⏩] SKIPPED         | Player ID: 221316395 (Already in history)
+2026-12-02 17:10:21,915 [ERROR]   [✗] FAILED         | Player ID: 199940192 -> USER INFO ERROR.
+2026-12-02 17:10:28,541 [INFO]   [⏩] SKIPPED         | Player ID: 746675875 (Already in history)
+2026-12-02 17:10:28,542 [INFO]   [⏩] SKIPPED         | Player ID: 253810329 (Already in history)
+2026-12-02 17:10:28,689 [ERROR]   [✗] FAILED         | Player ID: 189717993 -> USER INFO ERROR.
+2026-12-02 17:10:33,875 [INFO] --- Code: 'OFFICIALSTORE1124' ---
+2026-12-02 17:10:33,875 [INFO]   [⏩] SKIPPED         | Player ID: 206258850 (Already in history)
+2026-12-02 17:10:33,875 [INFO]   [⏩] SKIPPED         | Player ID: 178680408 (Already in history)
+2026-12-02 17:10:33,875 [INFO]   [⏩] SKIPPED         | Player ID: 197646356 (Already in history)
+2026-12-02 17:10:33,875 [INFO]   [⏩] SKIPPED         | Player ID: 190841885 (Already in history)
+2026-12-02 17:10:33,875 [INFO]   [⏩] SKIPPED         | Player ID: 198841815 (Already in history)
+2026-12-02 17:10:33,875 [INFO]   [⏩] SKIPPED         | Player ID: 200398539 (Already in history)
+2026-12-02 17:10:33,875 [INFO]   [⏩] SKIPPED         | Player ID: 233533445 (Already in history)
+2026-12-02 17:10:33,875 [INFO]   [⏩] SKIPPED         | Player ID: 179712561 (Already in history)
+2026-12-02 17:10:33,876 [INFO]   [⏩] SKIPPED         | Player ID: 248462897 (Already in history)
+2026-12-02 17:10:33,876 [INFO]   [⏩] SKIPPED         | Player ID: 179286900 (Already in history)
+2026-12-02 17:10:33,876 [INFO]   [⏩] SKIPPED         | Player ID: 138961481 (Already in history)
+2026-12-02 17:10:33,876 [INFO]   [⏩] SKIPPED         | Player ID: 215505556 (Already in history)
+2026-12-02 17:10:33,876 [INFO]   [⏩] SKIPPED         | Player ID: 191206910 (Already in history)
+2026-12-02 17:10:33,876 [INFO]   [⏩] SKIPPED         | Player ID: 206396393 (Already in history)
+2026-12-02 17:10:33,876 [INFO]   [⏩] SKIPPED         | Player ID: 199841828 (Already in history)
+2026-12-02 17:10:33,876 [INFO]   [⏩] SKIPPED         | Player ID: 181956502 (Already in history)
+2026-12-02 17:10:33,876 [INFO]   [⏩] SKIPPED         | Player ID: 215135464 (Already in history)
+2026-12-02 17:10:33,876 [INFO]   [⏩] SKIPPED         | Player ID: 221630710 (Already in history)
+2026-12-02 17:10:33,876 [INFO]   [⏩] SKIPPED         | Player ID: 198153961 (Already in history)
+2026-12-02 17:10:33,876 [INFO]   [⏩] SKIPPED         | Player ID: 206052445 (Already in history)
+2026-12-02 17:10:33,876 [INFO]   [⏩] SKIPPED         | Player ID: 288526153 (Already in history)
+2026-12-02 17:10:33,876 [INFO]   [⏩] SKIPPED         | Player ID: 236945509 (Already in history)
+2026-12-02 17:10:33,876 [INFO]   [⏩] SKIPPED         | Player ID: 194344232 (Already in history)
+2026-12-02 17:10:33,876 [INFO]   [⏩] SKIPPED         | Player ID: 178860721 (Already in history)
+2026-12-02 17:10:33,876 [INFO]   [⏩] SKIPPED         | Player ID: 252053499 (Already in history)
+2026-12-02 17:10:33,876 [INFO]   [⏩] SKIPPED         | Player ID: 178259965 (Already in history)
+2026-12-02 17:10:33,876 [INFO]   [⏩] SKIPPED         | Player ID: 232920331 (Already in history)
+2026-12-02 17:10:33,876 [INFO]   [⏩] SKIPPED         | Player ID: 221862687 (Already in history)
+2026-12-02 17:10:33,877 [INFO]   [⏩] SKIPPED         | Player ID: 199530391 (Already in history)
+2026-12-02 17:10:33,877 [INFO]   [⏩] SKIPPED         | Player ID: 207493182 (Already in history)
+2026-12-02 17:10:33,877 [INFO]   [⏩] SKIPPED         | Player ID: 181758388 (Already in history)
+2026-12-02 17:10:33,877 [INFO]   [⏩] SKIPPED         | Player ID: 197220451 (Already in history)
+2026-12-02 17:10:33,877 [INFO]   [⏩] SKIPPED         | Player ID: 270999856 (Already in history)
+2026-12-02 17:10:33,877 [INFO]   [⏩] SKIPPED         | Player ID: 179303271 (Already in history)
+2026-12-02 17:10:33,877 [INFO]   [⏩] SKIPPED         | Player ID: 230281501 (Already in history)
+2026-12-02 17:10:33,877 [INFO]   [⏩] SKIPPED         | Player ID: 236856728 (Already in history)
+2026-12-02 17:10:33,877 [INFO]   [⏩] SKIPPED         | Player ID: 243858391 (Already in history)
+2026-12-02 17:10:33,877 [INFO]   [⏩] SKIPPED         | Player ID: 233666803 (Already in history)
+2026-12-02 17:10:33,877 [INFO]   [⏩] SKIPPED         | Player ID: 147982644 (Already in history)
+2026-12-02 17:10:33,877 [INFO]   [⏩] SKIPPED         | Player ID: 178615267 (Already in history)
+2026-12-02 17:10:33,877 [INFO]   [⏩] SKIPPED         | Player ID: 711972452 (Already in history)
+2026-12-02 17:10:33,877 [INFO]   [⏩] SKIPPED         | Player ID: 711987337 (Already in history)
+2026-12-02 17:10:33,877 [INFO]   [⏩] SKIPPED         | Player ID: 708955382 (Already in history)
+2026-12-02 17:10:33,877 [INFO]   [⏩] SKIPPED         | Player ID: 164962541 (Already in history)
+2026-12-02 17:10:33,877 [INFO]   [⏩] SKIPPED         | Player ID: 359646774 (Already in history)
+2026-12-02 17:10:33,877 [INFO]   [⏩] SKIPPED         | Player ID: 191998452 (Already in history)
+2026-12-02 17:10:33,877 [INFO]   [⏩] SKIPPED         | Player ID: 651011180 (Already in history)
+2026-12-02 17:10:33,877 [INFO]   [⏩] SKIPPED         | Player ID: 221316395 (Already in history)
+2026-12-02 17:10:34,046 [ERROR]   [✗] FAILED         | Player ID: 199940192 -> USER INFO ERROR.
+2026-12-02 17:10:37,129 [INFO]   [⏩] SKIPPED         | Player ID: 746675875 (Already in history)
+2026-12-02 17:10:37,129 [INFO]   [⏩] SKIPPED         | Player ID: 253810329 (Already in history)
+2026-12-02 17:10:37,271 [ERROR]   [✗] FAILED         | Player ID: 189717993 -> USER INFO ERROR.
+2026-12-02 17:10:43,067 [INFO] --- Code: 'THANKYOU26' ---
+2026-12-02 17:10:43,067 [INFO]   [⏩] SKIPPED         | Player ID: 206258850 (Already in history)
+2026-12-02 17:10:43,067 [INFO]   [⏩] SKIPPED         | Player ID: 178680408 (Already in history)
+2026-12-02 17:10:43,067 [INFO]   [⏩] SKIPPED         | Player ID: 197646356 (Already in history)
+2026-12-02 17:10:43,067 [INFO]   [⏩] SKIPPED         | Player ID: 190841885 (Already in history)
+2026-12-02 17:10:43,067 [INFO]   [⏩] SKIPPED         | Player ID: 198841815 (Already in history)
+2026-12-02 17:10:43,067 [INFO]   [⏩] SKIPPED         | Player ID: 200398539 (Already in history)
+2026-12-02 17:10:43,068 [INFO]   [⏩] SKIPPED         | Player ID: 233533445 (Already in history)
+2026-12-02 17:10:43,068 [INFO]   [⏩] SKIPPED         | Player ID: 179712561 (Already in history)
+2026-12-02 17:10:43,068 [INFO]   [⏩] SKIPPED         | Player ID: 248462897 (Already in history)
+2026-12-02 17:10:43,068 [INFO]   [⏩] SKIPPED         | Player ID: 179286900 (Already in history)
+2026-12-02 17:10:43,068 [INFO]   [⏩] SKIPPED         | Player ID: 138961481 (Already in history)
+2026-12-02 17:10:43,068 [INFO]   [⏩] SKIPPED         | Player ID: 215505556 (Already in history)
+2026-12-02 17:10:43,068 [INFO]   [⏩] SKIPPED         | Player ID: 191206910 (Already in history)
+2026-12-02 17:10:43,068 [INFO]   [⏩] SKIPPED         | Player ID: 206396393 (Already in history)
+2026-12-02 17:10:43,068 [INFO]   [⏩] SKIPPED         | Player ID: 199841828 (Already in history)
+2026-12-02 17:10:43,068 [INFO]   [⏩] SKIPPED         | Player ID: 181956502 (Already in history)
+2026-12-02 17:10:43,068 [INFO]   [⏩] SKIPPED         | Player ID: 215135464 (Already in history)
+2026-12-02 17:10:43,068 [INFO]   [⏩] SKIPPED         | Player ID: 221630710 (Already in history)
+2026-12-02 17:10:43,068 [INFO]   [⏩] SKIPPED         | Player ID: 198153961 (Already in history)
+2026-12-02 17:10:43,068 [INFO]   [⏩] SKIPPED         | Player ID: 206052445 (Already in history)
+2026-12-02 17:10:43,068 [INFO]   [⏩] SKIPPED         | Player ID: 288526153 (Already in history)
+2026-12-02 17:10:43,068 [INFO]   [⏩] SKIPPED         | Player ID: 236945509 (Already in history)
+2026-12-02 17:10:43,068 [INFO]   [⏩] SKIPPED         | Player ID: 194344232 (Already in history)
+2026-12-02 17:10:43,068 [INFO]   [⏩] SKIPPED         | Player ID: 178860721 (Already in history)
+2026-12-02 17:10:43,068 [INFO]   [⏩] SKIPPED         | Player ID: 252053499 (Already in history)
+2026-12-02 17:10:43,069 [INFO]   [⏩] SKIPPED         | Player ID: 178259965 (Already in history)
+2026-12-02 17:10:43,069 [INFO]   [⏩] SKIPPED         | Player ID: 232920331 (Already in history)
+2026-12-02 17:10:43,069 [INFO]   [⏩] SKIPPED         | Player ID: 221862687 (Already in history)
+2026-12-02 17:10:43,069 [INFO]   [⏩] SKIPPED         | Player ID: 199530391 (Already in history)
+2026-12-02 17:10:43,069 [INFO]   [⏩] SKIPPED         | Player ID: 207493182 (Already in history)
+2026-12-02 17:10:43,069 [INFO]   [⏩] SKIPPED         | Player ID: 181758388 (Already in history)
+2026-12-02 17:10:43,069 [INFO]   [⏩] SKIPPED         | Player ID: 197220451 (Already in history)
+2026-12-02 17:10:43,069 [INFO]   [⏩] SKIPPED         | Player ID: 270999856 (Already in history)
+2026-12-02 17:10:43,069 [INFO]   [⏩] SKIPPED         | Player ID: 179303271 (Already in history)
+2026-12-02 17:10:43,069 [INFO]   [⏩] SKIPPED         | Player ID: 230281501 (Already in history)
+2026-12-02 17:10:43,069 [INFO]   [⏩] SKIPPED         | Player ID: 236856728 (Already in history)
+2026-12-02 17:10:43,069 [INFO]   [⏩] SKIPPED         | Player ID: 243858391 (Already in history)
+2026-12-02 17:10:43,069 [INFO]   [⏩] SKIPPED         | Player ID: 233666803 (Already in history)
+2026-12-02 17:10:43,069 [INFO]   [⏩] SKIPPED         | Player ID: 147982644 (Already in history)
+2026-12-02 17:10:43,069 [INFO]   [⏩] SKIPPED         | Player ID: 178615267 (Already in history)
+2026-12-02 17:10:43,069 [INFO]   [⏩] SKIPPED         | Player ID: 711972452 (Already in history)
+2026-12-02 17:10:43,069 [INFO]   [⏩] SKIPPED         | Player ID: 711987337 (Already in history)
+2026-12-02 17:10:43,069 [INFO]   [⏩] SKIPPED         | Player ID: 708955382 (Already in history)
+2026-12-02 17:10:43,069 [INFO]   [⏩] SKIPPED         | Player ID: 164962541 (Already in history)
+2026-12-02 17:10:43,070 [INFO]   [⏩] SKIPPED         | Player ID: 359646774 (Already in history)
+2026-12-02 17:10:43,070 [INFO]   [⏩] SKIPPED         | Player ID: 191998452 (Already in history)
+2026-12-02 17:10:43,070 [INFO]   [⏩] SKIPPED         | Player ID: 651011180 (Already in history)
+2026-12-02 17:10:43,070 [INFO]   [⏩] SKIPPED         | Player ID: 221316395 (Already in history)
+2026-12-02 17:10:43,237 [ERROR]   [✗] FAILED         | Player ID: 199940192 -> USER INFO ERROR.
+2026-12-02 17:10:46,728 [INFO]   [⏩] SKIPPED         | Player ID: 746675875 (Already in history)
+2026-12-02 17:10:46,728 [INFO]   [⏩] SKIPPED         | Player ID: 253810329 (Already in history)
+2026-12-02 17:10:46,878 [ERROR]   [✗] FAILED         | Player ID: 189717993 -> USER INFO ERROR.
+2026-12-02 17:10:52,811 [INFO] --- Code: 'MOLLY122' ---
+2026-12-02 17:10:52,999 [INFO]   [✓] SUCCESS         | Player ID: 206258850
+2026-12-02 17:10:56,802 [INFO]   [-] ALREADY CLAIMED | Player ID: 178680408 (Same Event Type)
+2026-12-02 17:11:03,318 [INFO]   [✓] SUCCESS         | Player ID: 197646356
+2026-12-02 17:11:08,621 [INFO]   [✓] SUCCESS         | Player ID: 190841885
+2026-12-02 17:11:13,200 [INFO]   [✓] SUCCESS         | Player ID: 198841815
+2026-12-02 17:11:16,947 [INFO]   [-] ALREADY CLAIMED | Player ID: 200398539 (Same Event Type)
+2026-12-02 17:11:23,266 [INFO]   [-] ALREADY CLAIMED | Player ID: 233533445 (Same Event Type)
+2026-12-02 17:11:29,757 [INFO]   [✓] SUCCESS         | Player ID: 179712561
+2026-12-02 17:11:33,687 [INFO]   [✓] SUCCESS         | Player ID: 248462897
+2026-12-02 17:11:40,094 [INFO]   [✓] SUCCESS         | Player ID: 179286900
+2026-12-02 17:11:44,982 [INFO]   [-] ALREADY CLAIMED | Player ID: 138961481 (Same Event Type)
+2026-12-02 17:11:51,142 [INFO]   [✓] SUCCESS         | Player ID: 215505556
+2026-12-02 17:11:54,808 [INFO]   [✓] SUCCESS         | Player ID: 191206910
+2026-12-02 17:11:58,420 [INFO]   [✓] SUCCESS         | Player ID: 206396393
+2026-12-02 17:12:04,200 [INFO]   [-] ALREADY CLAIMED | Player ID: 199841828 (Same Event Type)
+2026-12-02 17:12:10,980 [INFO]   [✓] SUCCESS         | Player ID: 181956502
+2026-12-02 17:12:17,251 [INFO]   [-] ALREADY CLAIMED | Player ID: 215135464 (Same Event Type)
+2026-12-02 17:12:22,193 [INFO]   [✓] SUCCESS         | Player ID: 221630710
+2026-12-02 17:12:26,579 [INFO]   [✓] SUCCESS         | Player ID: 198153961
+2026-12-02 17:12:32,077 [WARNING]   [⏳] API TIMEOUT RETRY | Player ID: 206052445 -> Server requested retry. Backoff 2.13s (1/3)...
+2026-12-02 17:12:34,387 [INFO]   [✓] SUCCESS         | Player ID: 206052445
+2026-12-02 17:12:38,537 [INFO]   [✓] SUCCESS         | Player ID: 288526153
+2026-12-02 17:12:42,268 [INFO]   [✓] SUCCESS         | Player ID: 236945509
+2026-12-02 17:12:47,032 [INFO]   [✓] SUCCESS         | Player ID: 194344232
+2026-12-02 17:12:52,179 [INFO]   [✓] SUCCESS         | Player ID: 178860721
+2026-12-02 17:12:58,158 [INFO]   [✓] SUCCESS         | Player ID: 252053499
+2026-12-02 17:13:01,567 [INFO]   [✓] SUCCESS         | Player ID: 178259965
+2026-12-02 17:13:05,334 [INFO]   [✓] SUCCESS         | Player ID: 232920331
+2026-12-02 17:13:09,294 [INFO]   [✓] SUCCESS         | Player ID: 221862687
+2026-12-02 17:13:13,888 [INFO]   [✓] SUCCESS         | Player ID: 199530391
+2026-12-02 17:13:20,871 [INFO]   [-] ALREADY CLAIMED | Player ID: 207493182 (Same Event Type)
+2026-12-02 17:13:27,283 [INFO]   [✓] SUCCESS         | Player ID: 181758388
+2026-12-02 17:13:32,858 [INFO]   [-] ALREADY CLAIMED | Player ID: 197220451 (Same Event Type)
+2026-12-02 17:13:36,053 [INFO]   [✓] SUCCESS         | Player ID: 270999856
+2026-12-02 17:13:42,841 [INFO]   [✓] SUCCESS         | Player ID: 179303271
+2026-12-02 17:13:46,291 [INFO]   [✓] SUCCESS         | Player ID: 230281501
+2026-12-02 17:13:53,099 [INFO]   [✓] SUCCESS         | Player ID: 236856728
+2026-12-02 17:13:58,006 [INFO]   [✓] SUCCESS         | Player ID: 243858391
+2026-12-02 17:14:04,607 [INFO]   [✓] SUCCESS         | Player ID: 233666803
+2026-12-02 17:14:08,580 [INFO]   [✓] SUCCESS         | Player ID: 147982644
+2026-12-02 17:14:15,546 [INFO]   [✓] SUCCESS         | Player ID: 178615267
+2026-12-02 17:14:22,452 [INFO]   [✓] SUCCESS         | Player ID: 711972452
+2026-12-02 17:14:27,330 [INFO]   [✓] SUCCESS         | Player ID: 711987337
+2026-12-02 17:14:31,160 [INFO]   [✓] SUCCESS         | Player ID: 708955382
+2026-12-02 17:14:37,563 [INFO]   [✓] SUCCESS         | Player ID: 164962541
+2026-12-02 17:14:43,070 [INFO]   [✓] SUCCESS         | Player ID: 359646774
+2026-12-02 17:14:48,176 [INFO]   [✓] SUCCESS         | Player ID: 191998452
+2026-12-02 17:14:53,002 [INFO]   [✓] SUCCESS         | Player ID: 651011180
+2026-12-02 17:14:56,293 [INFO]   [-] ALREADY CLAIMED | Player ID: 221316395 (Same Event Type)
+2026-12-02 17:15:01,730 [ERROR]   [✗] FAILED         | Player ID: 199940192 -> USER INFO ERROR.
+2026-12-02 17:15:05,045 [INFO]   [✓] SUCCESS         | Player ID: 746675875
+2026-12-02 17:15:08,548 [INFO]   [✓] SUCCESS         | Player ID: 253810329
+2026-12-02 17:15:15,047 [ERROR]   [✗] FAILED         | Player ID: 189717993 -> USER INFO ERROR.
+2026-12-02 17:15:20,042 [INFO] --- Code: 'HelloDecember' ---
+2026-12-02 17:15:20,222 [INFO]   [✓] SUCCESS         | Player ID: 206258850
+2026-12-02 17:15:26,485 [INFO]   [-] ALREADY CLAIMED | Player ID: 178680408 (Same Event Type)
+2026-12-02 17:15:31,998 [INFO]   [✓] SUCCESS         | Player ID: 197646356
+2026-12-02 17:15:35,956 [INFO]   [✓] SUCCESS         | Player ID: 190841885
+2026-12-02 17:15:39,397 [INFO]   [✓] SUCCESS         | Player ID: 198841815
+2026-12-02 17:15:46,555 [INFO]   [-] ALREADY CLAIMED | Player ID: 200398539 (Same Event Type)
+2026-12-02 17:15:49,983 [INFO]   [-] ALREADY CLAIMED | Player ID: 233533445 (Same Event Type)
+2026-12-02 17:15:54,028 [INFO]   [✓] SUCCESS         | Player ID: 179712561
+2026-12-02 17:15:57,805 [INFO]   [✓] SUCCESS         | Player ID: 248462897
+2026-12-02 17:16:01,906 [INFO]   [✓] SUCCESS         | Player ID: 179286900
+2026-12-02 17:16:05,270 [INFO]   [-] ALREADY CLAIMED | Player ID: 138961481 (Same Event Type)
+2026-12-02 17:16:11,485 [INFO]   [✓] SUCCESS         | Player ID: 215505556
+2026-12-02 17:16:14,793 [INFO]   [✓] SUCCESS         | Player ID: 191206910
+2026-12-02 17:16:18,912 [INFO]   [✓] SUCCESS         | Player ID: 206396393
+2026-12-02 17:16:23,293 [INFO]   [-] ALREADY CLAIMED | Player ID: 199841828 (Same Event Type)
+2026-12-02 17:16:26,788 [INFO]   [✓] SUCCESS         | Player ID: 181956502
+2026-12-02 17:16:32,363 [INFO]   [-] ALREADY CLAIMED | Player ID: 215135464 (Same Event Type)
+2026-12-02 17:16:37,073 [INFO]   [✓] SUCCESS         | Player ID: 221630710
+2026-12-02 17:16:40,510 [INFO]   [✓] SUCCESS         | Player ID: 198153961
+2026-12-02 17:16:45,686 [INFO]   [✓] SUCCESS         | Player ID: 206052445
+2026-12-02 17:16:51,782 [INFO]   [✓] SUCCESS         | Player ID: 288526153
+2026-12-02 17:16:55,668 [INFO]   [✓] SUCCESS         | Player ID: 236945509
+2026-12-02 17:17:01,217 [INFO]   [✓] SUCCESS         | Player ID: 194344232
+2026-12-02 17:17:05,881 [INFO]   [✓] SUCCESS         | Player ID: 178860721
+2026-12-02 17:17:10,778 [INFO]   [✓] SUCCESS         | Player ID: 252053499
+2026-12-02 17:17:16,473 [INFO]   [✓] SUCCESS         | Player ID: 178259965
+2026-12-02 17:17:20,589 [INFO]   [✓] SUCCESS         | Player ID: 232920331
+2026-12-02 17:17:27,655 [INFO]   [✓] SUCCESS         | Player ID: 221862687
+2026-12-02 17:17:32,853 [INFO]   [✓] SUCCESS         | Player ID: 199530391
+2026-12-02 17:17:36,481 [INFO]   [-] ALREADY CLAIMED | Player ID: 207493182 (Same Event Type)
+2026-12-02 17:17:43,629 [INFO]   [✓] SUCCESS         | Player ID: 181758388
+2026-12-02 17:17:50,666 [INFO]   [-] ALREADY CLAIMED | Player ID: 197220451 (Same Event Type)
+2026-12-02 17:17:54,571 [INFO]   [✓] SUCCESS         | Player ID: 270999856
+2026-12-02 17:17:57,880 [INFO]   [✓] SUCCESS         | Player ID: 179303271
+2026-12-02 17:18:02,576 [INFO]   [✓] SUCCESS         | Player ID: 230281501
+2026-12-02 17:18:07,447 [INFO]   [✓] SUCCESS         | Player ID: 236856728
+2026-12-02 17:18:13,545 [INFO]   [✓] SUCCESS         | Player ID: 243858391
+2026-12-02 17:18:18,781 [INFO]   [✓] SUCCESS         | Player ID: 233666803
+2026-12-02 17:18:25,801 [INFO]   [✓] SUCCESS         | Player ID: 147982644
+2026-12-02 17:18:29,760 [INFO]   [✓] SUCCESS         | Player ID: 178615267
+2026-12-02 17:18:34,628 [INFO]   [✓] SUCCESS         | Player ID: 711972452
+2026-12-02 17:18:40,579 [INFO]   [✓] SUCCESS         | Player ID: 711987337
+2026-12-02 17:18:47,052 [INFO]   [✓] SUCCESS         | Player ID: 708955382
+2026-12-02 17:18:51,413 [INFO]   [✓] SUCCESS         | Player ID: 164962541
+2026-12-02 17:18:57,582 [INFO]   [✓] SUCCESS         | Player ID: 359646774
+2026-12-02 17:19:02,488 [INFO]   [✓] SUCCESS         | Player ID: 191998452
+2026-12-02 17:19:05,870 [INFO]   [✓] SUCCESS         | Player ID: 651011180
+2026-12-02 17:19:12,696 [INFO]   [-] ALREADY CLAIMED | Player ID: 221316395 (Same Event Type)
+2026-12-02 17:19:17,315 [ERROR]   [✗] FAILED         | Player ID: 199940192 -> USER INFO ERROR.
+2026-12-02 17:19:22,044 [INFO]   [✓] SUCCESS         | Player ID: 746675875
+2026-12-02 17:19:28,529 [INFO]   [✓] SUCCESS         | Player ID: 253810329
+2026-12-02 17:19:35,178 [ERROR]   [✗] FAILED         | Player ID: 189717993 -> USER INFO ERROR.
+2026-12-02 17:19:40,844 [INFO] 
+==========================================
+         REDEMPTION SUMMARY REPORT        
+==========================================
+  Total Unique Player IDs    : 52
+  Total History Unique IDs   : 69
+------------------------------------------
+  [✓] Newly Redeemed         : 82
+  [-] Already Claimed (API)  : 18
+  [⏩] Skipped (Local Memory) : 508
+  [!] Expired Codes           : 156
+  [✗] Failed Requests         : 16
+------------------------------------------
+  TOTAL SUCCESSFUL / CLAIMED : 608 / 780
+==========================================
+
